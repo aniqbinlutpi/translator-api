@@ -1,4 +1,9 @@
 from fastapi import FastAPI
+from dotenv import load_dotenv
+
+# Load environment variables from .env
+load_dotenv()
+
 from schemas import *
 from translator import translate
 
